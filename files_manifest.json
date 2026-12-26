@@ -1,16 +1,16 @@
 {
   "version": "files-5m-v1",
   "base_url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/",
-  "total_files": 674,
+  "total_files": 666,
   "total_bytes": 2151509111,
   "total_download_bytes": 1171790214,
   "files": [
     {
       "path": "Adjustable.cfg",
-      "size": 673,
-      "sha256": "df442569a5d1f7e27e9cf1c358c56deed24ebe63f2afe318c423f31b55d9186d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/Adjustable.cfg.zst",
-      "download_size": 331,
+      "size": 154,
+      "sha256": "7e5246709aeb2645b7504a1bfdeaee52f44ffe1b76f3f256628e88d2089c0621",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/Adjustable.cfg.zst",
+      "download_size": 124,
       "compression": "zstd"
     },
     {
@@ -31,26 +31,10 @@
     },
     {
       "path": "GTASAMP10.b",
-      "size": 195000,
-      "sha256": "c715d6a75c8a010f42efdd9227687a0d741f906772cf66426f4d9c0eb6701656",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/GTASAMP10.b.zst",
-      "download_size": 20081,
-      "compression": "zstd"
-    },
-    {
-      "path": "Optimize_Fps.img",
-      "size": 3011,
-      "sha256": "2abbb3b413146d1de9d287de0be1a9c4731e44727958e79c8816a23205740dac",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/Optimize_Fps.img.zst",
-      "download_size": 2051,
-      "compression": "zstd"
-    },
-    {
-      "path": "Optimize_Lag.img",
-      "size": 773,
-      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/Optimize_Lag.img.zst",
-      "download_size": 239,
+      "size": 130000,
+      "sha256": "b0f4edf62ba3b828571aa00ae19fc33a2be018ad9e4e041684d39033c8bcead8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/GTASAMP10.b.zst",
+      "download_size": 6621,
       "compression": "zstd"
     },
     {
@@ -59,22 +43,6 @@
       "sha256": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a",
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__SAMP.ide.zst",
       "download_size": 16759,
-      "compression": "zstd"
-    },
-    {
-      "path": "SAMP/TIMECYC.DAT",
-      "size": 56342,
-      "sha256": "de1c9b4ef56411cc69dd6c5cb6ae493084a1cd1aabdba2193585b38324ba68e6",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/SAMP__TIMECYC.DAT.zst",
-      "download_size": 2749,
-      "compression": "zstd"
-    },
-    {
-      "path": "SAMP/WEAPON.dat",
-      "size": 11585,
-      "sha256": "033b3db45a00464fd95cb28870c97b45b0712f0ac53f3e8c586c88aaa0a420f8",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/SAMP__WEAPON.dat.zst",
-      "download_size": 3184,
       "compression": "zstd"
     },
     {
@@ -2691,14 +2659,6 @@
       "compression": "zstd"
     },
     {
-      "path": "data/SALodLights.dat",
-      "size": 67190,
-      "sha256": "43a7d173309da06f2ab6ba0a163a355e5cbddcc5aac5cff824d37db7c319373e",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__SALodLights.dat.zst",
-      "download_size": 16048,
-      "compression": "zstd"
-    },
-    {
       "path": "data/ShopUVs.dat",
       "size": 30509,
       "sha256": "4b74b27a88807e5fe2ac9ec7d21dbd1198d1f3447db2d1bc745bf7a82d487183",
@@ -2808,22 +2768,6 @@
       "sha256": "3aea4d74891f77602e1e7e32e3dfd6716fcccf257e87f7ab43c57f64339ff8c2",
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__default.ide.zst",
       "download_size": 1306,
-      "compression": "zstd"
-    },
-    {
-      "path": "data/fixLagRockstarMobile.dat",
-      "size": 123320,
-      "sha256": "a5a0ba104cf907880bd413ad944a327f4a98823c5aedb70ce49cc650b4a76990",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__fixLagRockstarMobile.dat.zst",
-      "download_size": 1356,
-      "compression": "zstd"
-    },
-    {
-      "path": "data/fix\u2606Fc\u2606.dat",
-      "size": 123320,
-      "sha256": "a5a0ba104cf907880bd413ad944a327f4a98823c5aedb70ce49cc650b4a76990",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__fix_Fc_.dat.zst",
-      "download_size": 1356,
       "compression": "zstd"
     },
     {
@@ -4116,10 +4060,10 @@
     },
     {
       "path": "data/plants.dat",
-      "size": 9835,
-      "sha256": "3deaaad5713c98addf147af989e46a4492cd0ada2d316e503ddd52b0b9e83649",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__plants.dat.zst",
-      "download_size": 2382,
+      "size": 9887,
+      "sha256": "d989d13c540be6e8c7e381ac1785a61a99ca8dc97002ed9013a0312b5dab08a8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__plants.dat.zst",
+      "download_size": 2101,
       "compression": "zstd"
     },
     {
@@ -4132,18 +4076,10 @@
     },
     {
       "path": "data/procobj.dat",
-      "size": 12787,
-      "sha256": "5dd4a6666882d97ad42828fe55856ec26cd1a53d10016b42c4cfd4ef088d1273",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__procobj.dat.zst",
-      "download_size": 2354,
-      "compression": "zstd"
-    },
-    {
-      "path": "data/script/mainV1.scm",
-      "size": 3169778,
-      "sha256": "c09e88e03e726a2f061bbbdf7a9ae8e8c3af0881092bd6be0c48054d0a93e60d",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__script__mainV1.scm.zst",
-      "download_size": 1089370,
+      "size": 10019,
+      "sha256": "b41895965d087b90aa8b11a66849002a08256a27010209b2b534e0f4438d95c5",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__procobj.dat.zst",
+      "download_size": 1570,
       "compression": "zstd"
     },
     {
@@ -4156,10 +4092,10 @@
     },
     {
       "path": "data/script/scriptv1.img",
-      "size": 561152,
-      "sha256": "d7d76957df37eb85b2df3aff1cf9ab9963a152b19e4a208cd5e49e72a457f525",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__script__scriptv1.img.zst",
-      "download_size": 152592,
+      "size": 4096,
+      "sha256": "99053a8ebc73015ca554f20e74f46b910a356049c2ec624afbcae8607add211d",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__script__scriptv1.img.zst",
+      "download_size": 47,
       "compression": "zstd"
     },
     {
@@ -4204,10 +4140,10 @@
     },
     {
       "path": "data/timecyc.dat",
-      "size": 56342,
-      "sha256": "de1c9b4ef56411cc69dd6c5cb6ae493084a1cd1aabdba2193585b38324ba68e6",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__timecyc.dat.zst",
-      "download_size": 2749,
+      "size": 39406,
+      "sha256": "fe66c37be300b715f043bbaba9bf0a8558b64ebe55104006823c92f96a6854d6",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__timecyc.dat.zst",
+      "download_size": 1336,
       "compression": "zstd"
     },
     {
@@ -4355,22 +4291,6 @@
       "compression": "zstd"
     },
     {
-      "path": "gta_sa.set",
-      "size": 167,
-      "sha256": "dd0c7cbb94e65b263f0c3765e3bf81c264501354412e34be737a283db3cf5bc2",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/gta_sa.set.zst",
-      "download_size": 99,
-      "compression": "zstd"
-    },
-    {
-      "path": "gtasatelem.set",
-      "size": 392,
-      "sha256": "ce4a5ef498228b2691a8ede97ec02eb8795a41a1111672253b21322e884babab",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/gtasatelem.set.zst",
-      "download_size": 65,
-      "compression": "zstd"
-    },
-    {
       "path": "models/MINFO.BIN",
       "size": 41100,
       "sha256": "ea3458282f3869b9492ee4dbedb597036cb7b4811479a65714e5a85b46675514",
@@ -4416,14 +4336,6 @@
       "sha256": "44490cd4a746eb67392f3add94981cf1ad979a929c1230229213c07899f2d8c6",
       "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/models__effectsPC.txd.zst",
       "download_size": 916377,
-      "compression": "zstd"
-    },
-    {
-      "path": "patch_medium.img",
-      "size": 773,
-      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/patch_medium.img.zst",
-      "download_size": 239,
       "compression": "zstd"
     },
     {
@@ -5390,6 +5302,30 @@
       "sha256": "a398772ebe879cfa9a2cce34b5bf3e2d22be70f9541667fdc281233be840700a",
       "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__txd__txd.unc.tmb.zst",
       "download_size": 23634,
+      "compression": "zstd"
+    },
+    {
+      "path": "SAMP/TIMECYC.dat",
+      "size": 38974,
+      "sha256": "9e65fc560cc555ca366067e9d6c01f055606a002787d9efabd3b4a9b12302e9f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__TIMECYC.dat.zst",
+      "download_size": 1490,
+      "compression": "zstd"
+    },
+    {
+      "path": "SAMP/weapon.dat",
+      "size": 11585,
+      "sha256": "033b3db45a00464fd95cb28870c97b45b0712f0ac53f3e8c586c88aaa0a420f8",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/SAMP__weapon.dat.zst",
+      "download_size": 2878,
+      "compression": "zstd"
+    },
+    {
+      "path": "data/script/mainv1.scm",
+      "size": 18398,
+      "sha256": "0da4941df1e981e8011d81e99824d59276e64294c50d2e8a1409f6e0a458f3ad",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__script__mainv1.scm.zst",
+      "download_size": 6356,
       "compression": "zstd"
     }
   ]
