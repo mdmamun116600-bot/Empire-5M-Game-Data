@@ -3244,10 +3244,10 @@
     },
     {
       "path": "data/maps/LA/LAxref.ide",
-      "size": 10554,
-      "sha256": "9727b2939afe73cd4af490a389216ca7d452f7c18dffd6237b1e8ec219b61109",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__maps__LA__LAxref.ide.zst",
-      "download_size": 2721,
+      "size": 10477,
+      "sha256": "8d4f508d062fb0bbb7c9a5bc90c7070e833e4b5043097d457db763f504802745",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__maps__LA__LAxref.ide.zst",
+      "download_size": 2317,
       "compression": "zstd"
     },
     {
@@ -3436,10 +3436,10 @@
     },
     {
       "path": "data/maps/country/countrye.ipl",
-      "size": 53544,
-      "sha256": "93f291320cc6f4274b87ef645dbc4bb15664f3b32705f85a3ca963c51ebadc73",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/data__maps__country__countrye.ipl.zst",
-      "download_size": 13922,
+      "size": 49301,
+      "sha256": "d611734b0e0260870c9a46d33121650ca306a35f7b152bee27ff97a422ae4748",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/data__maps__country__countrye.ipl.zst",
+      "download_size": 11485,
       "compression": "zstd"
     },
     {
@@ -4588,10 +4588,10 @@
     },
     {
       "path": "texdb/gta3.img",
-      "size": 543709184,
-      "sha256": "be875e692f62281f3d6872d7738aab40b85fedd0d1876c256620954df45a79d3",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/texdb__gta3.img.zst",
-      "download_size": 225794485,
+      "size": 283521024,
+      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta3.img.zst",
+      "download_size": 97485366,
       "compression": "zstd"
     },
     {
@@ -4700,10 +4700,10 @@
     },
     {
       "path": "texdb/gta_int.img",
-      "size": 50753536,
-      "sha256": "65c8a00b58de89e52d63de21ed6ad4fe3a2bee33950e07cc74918d0923d9b965",
-      "url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/files-5m-v1/texdb__gta_int.img.zst",
-      "download_size": 19336219,
+      "size": 44836864,
+      "sha256": "8734b103d0b3004042f36902d15246af53c59a7c42773f1a44fc7cc21d21c5cf",
+      "url": "https://github.com/mdmamun116600-bot/Empire-Mobile-RP-Data/releases/download/files-v2/texdb__gta_5Fint.img.zst",
+      "download_size": 14645577,
       "compression": "zstd"
     },
     {
