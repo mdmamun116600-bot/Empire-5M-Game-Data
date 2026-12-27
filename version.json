@@ -1,9 +1,9 @@
 {
-  "apk_version_code": 154,
-  "apk_version_name": "build_1.0.49",
+  "apk_version_code": 155,
+  "apk_version_name": "build_1.0.50",
   "apk_download_url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/launcher-latest/app-debug.apk",
-  "apk_size_bytes": 298961077,
-  "changelog": "v154 (build_1.0.49): Vehicle tuning mods, paintjobs & body colors restored; added in-vehicle NOS button; persistent signing keystore for seamless in-place APK updates; improved GitHub redirect handling in auto-updater.",
+  "apk_size_bytes": 229781921,
+  "changelog": "v155 (build_1.0.50): Fixed ARM64 vehicle spawn crash (ScriptCommand), skipped post-Play loading screen, new Electric-Blue portrait launcher with animated anime characters & transparent Empire logo, sliding > shortcut bar + NOS button, silent download notification with Cancel button, and removed 67.5MB unused bloat.",
   "files_version": 4,
   "files": []
 }
