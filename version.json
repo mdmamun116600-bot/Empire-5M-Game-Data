@@ -1,6 +1,6 @@
 {
-  "apk_version_code": 149,
-  "apk_version_name": "build_1.0.44",
+  "apk_version_code": 150,
+  "apk_version_name": "build_1.0.45",
   "apk_download_url": "https://github.com/mdmamun116600-bot/Hizen-Roleplay-EN/releases/download/latest/app-release.apk",
   "apk_size_bytes": 0,
   "changelog": "- Restored vanilla GTA:SA HUD, Radar, and Touch Controls\n- Added collapsible SA-MP shortcut bar (CHAT, TAB, KEYS: ALT, Y, N, H, F, C, 2)\n- Added Auto-Update & Top Status-Bar Notification system",
