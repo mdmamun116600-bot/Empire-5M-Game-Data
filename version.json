@@ -1,9 +1,9 @@
 {
-  "apk_version_code": 153,
-  "apk_version_name": "build_1.0.48",
+  "apk_version_code": 154,
+  "apk_version_name": "build_1.0.49",
   "apk_download_url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/launcher-latest/app-debug.apk",
-  "apk_size_bytes": 298952885,
-  "changelog": "- Restored vanilla GTA:SA HUD, Radar, and Touch Controls\n- Added collapsible SA-MP shortcut bar (CHAT, TAB, KEYS: ALT, Y, N, H, F, C, 2)\n- Added Auto-Update & Top Status-Bar Notification system",
+  "apk_size_bytes": 298961077,
+  "changelog": "v154 (build_1.0.49): Vehicle tuning mods, paintjobs & body colors restored; added in-vehicle NOS button; persistent signing keystore for seamless in-place APK updates; improved GitHub redirect handling in auto-updater.",
   "files_version": 4,
   "files": []
 }
