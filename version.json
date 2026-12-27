@@ -1,9 +1,9 @@
 {
-  "apk_version_code": 155,
-  "apk_version_name": "build_1.0.50",
+  "apk_version_code": 156,
+  "apk_version_name": "build_1.0.51",
   "apk_download_url": "https://github.com/mdmamun116600-bot/Empire-5M-Game-Data/releases/download/launcher-latest/app-debug.apk",
-  "apk_size_bytes": 229781921,
-  "changelog": "v155 (build_1.0.50): Fixed ARM64 vehicle spawn crash (ScriptCommand), skipped post-Play loading screen, new Electric-Blue portrait launcher with animated anime characters & transparent Empire logo, sliding > shortcut bar + NOS button, silent download notification with Cancel button, and removed 67.5MB unused bloat.",
+  "apk_size_bytes": 230084112,
+  "changelog": "v156 (build_1.0.51): Added in-game Empire Game Menu (CONTINUE / MAP / SETTINGS / EXIT) with live player card & pause timer, fullscreen 20:9 navy-tinted SA map with tap-to-set waypoint (accessible via minimap tap, ESC, or Back key), 4-tab in-game Settings (Display, Audio, Controls, Interface), and Button Layout Editor.",
   "files_version": 4,
   "files": []
 }
